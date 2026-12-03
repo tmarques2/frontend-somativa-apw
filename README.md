@@ -4,7 +4,7 @@
 
 Interface web responsiva para descobrir filmes, consultar detalhes e salvar favoritos.
 
-[Acessar aplicação](https://front-integrador-atlaslab.netlify.app/)
+[Acessar aplicação](https://front-somativa-apw.netlify.app/)
 
 ![Vue.js](https://img.shields.io/badge/Vue.js-3-42b883?style=for-the-badge&logo=vuedotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646cff?style=for-the-badge&logo=vite&logoColor=white)
